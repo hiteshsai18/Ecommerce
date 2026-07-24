@@ -47,12 +47,11 @@ Session(app)
 
 
 mydb = connection.MySQLConnection(
-    user='root',
     host='localhost',
+    user='ecom029',
     password='admin',
-    db='ecom029'
+    database='ecom029'
 )
-
 client = razorpay.Client(auth=('rzp_test_TEuDHI8Wd0eKZt', 'BielZhhW3kKLOPlpalRPnrJk'))
 def genotp():
     return random.randint(100000, 999999)
